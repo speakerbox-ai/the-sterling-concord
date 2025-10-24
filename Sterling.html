@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-M">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Meta Tags from Content Plan -->
+    <title>Luxury Lifestyle & Concierge Services | The Sterling Concorde</title>
+    <meta name="description" content="The Sterling Concorde offers seamless global lifestyle management — from private travel and real estate to vehicle relocation and bespoke concierge services. Experience effortless luxury worldwide.">
+    <meta name_keywords content="luxury lifestyle services, global concierge, private travel management, luxury real estate advisory, vehicle relocation, bespoke travel, high net worth services, global mobility, luxury property acquisition">
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://res.cloudinary.com/drhr62tc3/image/upload/v1761297850/STERLING_SVG_k6p6kl.svg" type="image/svg+xml">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <style>
+        body {
+            background-color: #08063C; /* Deep Midnight Blue */
+            color: #F8F8F8; /* Ivory White */
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+            line-height: 1.2;
+        }
+
+        /* Custom Colors */
+        .text-ivory { color: #F8F8F8; }
+        .text-gold { color: #E3CDA8; }
+        .bg-midnight { background-color: #08063C; }
+        .bg-navy { background-color: #07053B; }
+        .bg-indigo { background-color: #000035; }
+        .border-gold { border-color: #E3CDA8; }
+        .accent-gold { color: #E3CDA8; }
+        
+        /* Button Styles */
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.75rem;
+            border-radius: 9999px; /* pill shape */
+            font-size: 0.9rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .btn-primary {
+            background-color: #E3CDA8; /* Champagne Gold */
+            color: #08063C; /* Deep Midnight Blue */
+            border: 1px solid #E3CDA8;
+        }
+        .btn-primary:hover {
+            background-color: transparent;
+            color: #E3CDA8;
+        }
+        .btn-secondary {
+            background-color: transparent;
+            color: #E3CDA8;
+            border: 1px solid #E3CDA8;
+        }
+        .btn-secondary:hover {
+            background-color: #E3CDA8;
+            color: #08063C;
+        }
+        
+        /* Custom UI Elements */
+        .divider-gold {
+            height: 1px;
+            width: 100px;
+            background-color: #E3CDA8;
+            margin: 1.5rem auto;
+        }
+        
+        .timeline-item {
+            position: relative;
+            padding-left: 2.5rem;
+            padding-bottom: 2rem;
+            border-left: 1px solid #E3CDA8;
+        }
+        .timeline-item:last-child {
+            border-left-color: transparent;
+            padding-bottom: 0;
+        }
+        .timeline-dot {
+            position: absolute;
+            left: -0.5rem;
+            top: 0.25rem;
+            height: 1rem;
+            width: 1rem;
+            border-radius: 50%;
+            background-color: #E3CDA8;
+            border: 2px solid #08063C;
+        }
+
+        /* Navigation */
+        .nav-link {
+            position: relative;
+            color: #F8F8F8;
+            transition: color 0.3s ease;
+            padding: 0.5rem 0;
+            font-size: 0.9rem;
+            letter-spacing: 0.025em;
+        }
+        .nav-link:hover {
+            color: #E3CDA8;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background-color: #E3CDA8;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        /* Section Padding */
+        .section-padding {
+            padding-top: 6rem;
+            padding-bottom: 6rem;
+        }
+        @media (max-width: 768px) {
+            .section-padding {
+                padding-top: 4rem;
+                padding-bottom: 4rem;
+            }
+        }
+        
+        /* Fade-in Animation */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Image Placeholder */
+        .image-placeholder {
+            background-color: #07053B; /* Imperial Navy */
+            border: 1px solid #000035; /* Royal Indigo */
+        }
+    </style>
+</head>
+
+<body class="bg-midnight text-ivory">
+
+    <!-- Header & Navigation -->
+    <header class="bg-midnight/80 backdrop-blur-lg fixed top-0 left-0 right-0 z-50 shadow-lg shadow-indigo/10">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#home" class="flex items-center space-x-3">
+                <img src="https://res.cloudinary.com/drhr62tc3/image/upload/v1761297850/STERLING_SVG_k6p6kl.svg" alt="The Sterling Concorde Logo" class="h-10 w-10"
+                 onerror="this.onerror=null;this.style.display='none';">
+                <span class="font-heading text-xl font-semibold text-ivory hidden sm:block">The Sterling Concorde</span>
+            </a>
+            
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-ivory hover:text-gold focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="#about" class="nav-link">Ethos</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#real-estate" class="nav-link">Real Estate</a>
+                <a href="#presence" class="nav-link">Global Presence</a>
+                <a href="#circle" class="nav-link">The Circle</a>
+                <a href="#contact" class="btn btn-secondary btn-sm !px-4 !py-2">Request Access</a>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy shadow-lg">
+            <a href="#about" class="block py-3 px-6 text-ivory hover:bg-indigo">Ethos</a>
+            <a href="#services" class="block py-3 px-6 text-ivory hover:bg-indigo">Services</a>
+            <a href="#real-estate" class="block py-3 px-6 text-ivory hover:bg-indigo">Real Estate</a>
+            <a href="#presence" class="block py-3 px-6 text-ivory hover:bg-indigo">Global Presence</a>
+            <a href="#circle" class="block py-3 px-6 text-ivory hover:bg-indigo">The Circle</a>
+            <a href="#contact" class="block py-4 px-6">
+                <span class="btn btn-secondary w-full">Request Access</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Section 1: Home -->
+        <section id="home" class="h-screen min-h-[700px] flex items-center justify-center text-center bg-midnight relative overflow-hidden">
+            <!-- Ambient Effect (subtle gradient) -->
+            <div class="absolute inset-0 bg-gradient-to-b from-indigo/30 to-midnight"></div>
+            
+            <div class="container mx-auto px-6 z-10 fade-in">
+                <img src="https://res.cloudinary.com/drhr62tc3/image/upload/v1761297850/STERLING_SVG_k6p6kl.svg" alt="The Sterling Concorde Logo" class="h-24 w-24 mx-auto mb-8"
+                 onerror="this.onerror=null;this.style.display='none';">
+                
+                <h1 class="font-heading text-4xl sm:text-6xl md:text-7xl text-ivory mb-4">
+                    The Sterling Concorde
+                </h1>
+                <p class="text-2xl sm:text-3xl md:text-4xl text-gold font-heading mb-8">
+                    Luxury Without Boundaries
+                </p>
+                <p class="max-w-3xl mx-auto text-lg text-ivory/80 mb-12">
+                    At The Sterling Concorde, we curate a world of refined living — from private travel and prime real estate to vehicle relocation and lifestyle management. Our service is designed for those who value time, discretion, and precision above all else.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#services" class="btn btn-primary">Explore Services</a>
+                    <a href="#contact" class="btn btn-secondary">Request Access</a>
+                </div>
+            </div>
+            
+            <!-- Scroll Down Indicator -->
+            <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-10 text-ivory/70">
+                <svg class="w-6 h-6 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+            </div>
+        </section>
+
+        <!-- Section 2: About / Ethos -->
+        <section id="about" class="section-padding bg-navy">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-12">
+                    <!-- Text Content -->
+                    <div class="lg:w-1/2 text-center lg:text-left fade-in">
+                        <h2 class="font-heading text-4xl sm:text-5xl text-ivory mb-4">The Art of Effortless Living</h2>
+                        <h3 class="font-heading text-2xl text-gold mb-6">Redefining Modern Luxury</h3>
+                        <p class="text-lg text-ivory/80 mb-6">
+                            Luxury is not in what you own — it’s in how seamlessly life unfolds around you.
+                        </p>
+                        <p class="text-ivory/80 mb-8">
+                            The Sterling Concorde exists to simplify life for those who move globally and expect the world to move with them. Every journey, home, and experience is orchestrated with flawless attention and quiet confidence.
+                        </p>
+                        <div class="flex justify-center lg:justify-start space-x-6 text-gold font-heading text-lg">
+                            <span>Precision.</span>
+                            <span>Privacy.</span>
+                            <span>Presence.</span>
+                        </div>
+                    </div>
+                    <!-- Image -->
+                    <div class="lg:w-1/2 fade-in" style="transition-delay: 200ms;">
+                        <img src="https://res.cloudinary.com/drhr62tc3/image/upload/v1761300802/freepik__a-clean-geometric-overhead-knolling-shot-using-a-3__1911_j8igxr.jpg"
+                             alt="An advisor's desk, representing precision and planning."
+                             class="rounded-lg shadow-2xl object-cover w-full h-full aspect-[4/3]"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x450/07053B/E3CDA8?text=Precision';this.classList.add('image-placeholder');">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Services -->
+        <section id="services" class="section-padding bg-midnight text-center">
+            <div class="container mx-auto px-6">
+                <h2 class="font-heading text-4xl sm:text-5xl text-ivory mb-4 fade-in">The Sterling Experience</h2>
+                <p class="font-heading text-2xl text-gold mb-10 fade-in">Signature Services for the Modern Elite</p>
+                <p class="max-w-3xl mx-auto text-lg text-ivory/80 mb-16 fade-in">
+                    Every journey, every home, every destination — handled discreetly and flawlessly.
+                </p>
+
+                <!-- Service Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-left">
+                    
+                    <!-- Service 1: Luxury Travel -->
+                    <div class="bg-navy p-8 rounded-lg shadow-xl border border-indigo/50 fade-in">
+                        <img src="https://res.cloudinary.com/drhr62tc3/image/upload/v1761300800/freepik__extreme-closeup-ecu-macro-shot-with-a-100mm-prime-__1918_mv5ykg.jpg"
+                             alt="Luxury private jet interior."
+                             class="rounded-lg shadow-lg object-cover w-full h-56 mb-6"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x400/07053B/E3CDA8?text=Luxury+Travel';this.classList.add('image-placeholder');">
+                        <h3 class="font-heading text-2xl text-gold mb-3">Luxury Travel & Experiences</h3>
+                        <p class="text-ivory/80 mb-4">Private jets, yachts, and bespoke itineraries — each curated to your rhythm and taste.</p>
+                        <p class="text-ivory/70 italic">Because arrival is only the beginning.</p>
+                    </div>
+
+                    <!-- Service 2: Real Estate -->
+                    <div class="bg-navy p-8 rounded-lg shadow-xl border border-indigo/50 fade-in" style="transition-delay: 200ms;">
+                        <img src="https://res.cloudinary.com/drhr62tc3/image/upload/v1761300801/freepik__a-medium-shot-from-a-low-angle-captured-with-a-35m__1915_mzupkx.jpg"
+                             alt="Luxury villa infinity pool at twilight."
+                             class="rounded-lg shadow-lg object-cover w-full h-56 mb-6"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x400/07053B/E3CDA8?text=Real+Estate';this.classList.add('image-placeholder');">
+                        <h3 class="font-heading text-2xl text-gold mb-3">Luxury Real Estate Advisory</h3>
+                        <p class="text-ivory/80 mb-4">We connect discerning clients with exclusive properties worldwide, managing acquisition and relocation with absolute confidentiality.</p>
+                        <p class="text-ivory/70 italic">Home is not a location. It’s a feeling.</p>
+                    </div>
+
+                    <!-- Service 3: Vehicle Relocation -->
+                    <div class="bg-navy p-8 rounded-lg shadow-xl border border-indigo/50 fade-in" style="transition-delay: 400ms;">
+                        <img src="https://res.cloudinary.com/drhr62tc3/image/upload/v1761300802/freepik__macro-detail-shot-with-a-100mm-macro-lens-at-f35-t__1914_tkhncn.jpg"
+                             alt="Macro shot of a supercar's carbon fiber weave."
+                             class="rounded-lg shadow-lg object-cover w-full h-56 mb-6"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x400/07053B/E3CDA8?text=Vehicle+Relocation';this.classList.add('image-placeholder');">
+                        <h3 class="font-heading text-2xl text-gold mb-3">Vehicle Relocation</h3>
+                        <p class="text-ivory/80 mb-4">Global transportation for collector and luxury vehicles — insured, secure, and punctual.</p>
+                        <p class="text-ivory/70 italic">Handled with the care of a curator, not a courier.</p>
+                    </div>
+                    
+                    <!-- Other Services -->
+                    <div class="bg-navy p-8 rounded-lg shadow-xl border border-indigo/50 fade-in lg:col-span-3">
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                            <div>
+                                <h3 class="font-heading text-2xl text-gold mb-3">Concierge & Lifestyle</h3>
+                                <p class="text-ivory/80">From last-minute bookings to private events and VIP access. We don’t find openings. We create them.</p>
+                            </div>
+                            <div>
+                                <h3 class="font-heading text-2xl text-gold mb-3">Corporate Mobility</h3>
+                                <p class="text-ivory/80">Tailored programs for executives seeking seamless global travel and relocation support. Efficiency elevated to elegance.</p>
+                            </div>
+                            <div>
+                                <h3 class="font-heading text-2xl text-gold mb-3">Bespoke Requests</h3>
+                                <p class="text-ivory/80">Private shopping, art curation, wellness escapes — every request is designed from imagination, not templates.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Experience -->
+        <section id="experience" class="section-padding bg-navy">
+            <div class="container mx-auto px-6">
+                <div class="max-w-3xl mx-auto text-center mb-16">
+                    <h2 class="font-heading text-4xl sm:text-5xl text-ivory mb-4 fade-in">Your World, Orchestrated</h2>
+                    <p class="text-lg text-ivory/80 fade-in">
+                        Luxury is when nothing feels arranged — yet everything is in place.
+                    </p>
+                </div>
+                
+                <!-- Timeline -->
+                <div class="max-w-xl mx-auto fade-in">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h3 class="font-heading text-2xl text-gold mb-2">1. The Inquiry</h3>
+                        <p class="text-ivory/80">Every relationship begins with intent.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h3 class="font-heading text-2xl text-gold mb-2">2. The Conversation</h3>
+                        <p class="text-ivory/80">We understand your lifestyle, not just your logistics.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h3 class="font-heading text-2xl text-gold mb-2">3. The Arrangement</h3>
+                        <p class="text-ivory/80">Precision in every movement, visible or unseen.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h3 class="font-heading text-2xl text-gold mb-2">4. The Experience</h3>
+                        <p class="text-ivory/80">The world aligns quietly around you.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h3 class="font-heading text-2xl text-gold mb-2">5. The Continuity</h3>
+                        <p class="text-ivory/80">Our relationship evolves with your next chapter.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Real Estate -->
+        <section id="real-estate" class="section-padding bg-midnight">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-12">
+                    <!-- Image -->
+                    <div class="lg:w-1/2 fade-in">
+                        <img src="https://res.cloudinary.com/drhr62tc3/image/upload/v1761300800/freepik__a-telephoto-lens-135mm-shot-from-a-distance-compre__1919_cvh6hn.jpg"
+                             alt="The exclusive entrance to a modern luxury property."
+                             class="rounded-lg shadow-2xl object-cover w-full h-full aspect-[4/3] lg:aspect-[3/4]"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x800/08063C/E3CDA8?text=Residences';this.classList.add('image-placeholder');">
+                    </div>
+                    <!-- Text Content -->
+                    <div class="lg:w-1/2 text-center lg:text-left fade-in" style="transition-delay: 200ms;">
+                        <h2 class="font-heading text-4xl sm:text-5xl text-ivory mb-4">Residences Beyond Borders</h2>
+                        <p class="text-lg text-ivory/80 mb-6">
+                            Our real estate team curates a portfolio of the world’s most exceptional homes and investment opportunities — handpicked for design, privacy, and long-term value.
+                        </p>
+                        <p class="text-gold font-heading text-lg mb-8 tracking-wider">
+                            Dubai • London • Monaco • New York • Singapore • Riyadh • Maldives
+                        </p>
+                        <p class="text-ivory/80 mb-10">
+                            From acquisition to relocation, our service ensures that every address is more than a property — it’s an experience of belonging.
+                        </p>
+                        <div class="flex flex-col sm:flex-row justify-center lg:justify-start items-center space-y-4 sm:space-y-0 sm:space-x-6">
+                            <a href="#contact" class="btn btn-primary">Explore Residences</a>
+                            <a href="#contact" class="btn btn-secondary">Speak with an Advisor</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 6: Global Presence -->
+        <section id="presence" class="section-padding bg-navy text-center">
+            <div class="container mx-auto px-6">
+                <h2 class="font-heading text-4xl sm:text-5xl text-ivory mb-4 fade-in">A World Connected by Discretion</h2>
+                <p class="max-w-3xl mx-auto text-lg text-ivory/80 mb-10 fade-in">
+                    Our reach extends across continents and cultures. Whether you’re landing in London, relocating to Riyadh, or acquiring a property in New York — our presence ensures your experience remains consistent, personal, and discreet.
+                </p>
+                <!-- Map Layout -->
+                <div class="max-w-4xl mx-auto bg-indigo/50 p-6 rounded-lg shadow-xl border border-indigo fade-in">
+                    <p class="font-heading text-gold text-xl mb-4">Global Reach. Local Finesse. Infinite Access.</p>
+                    <div class="w-full h-64 md:h-96 rounded overflow-hidden shadow-lg">
+                        <img src="https://res.cloudinary.com/drhr62tc3/image/upload/v1761302716/29188845_global_network_12_vkquxm.jpg"
+                             alt="Global network map"
+                             class="w-full h-full object-cover"
+                             onerror="this.onerror=null;this.src='https://placehold.co/1000x600/000035/E3CDA8?text=Global+Presence';this.classList.add('image-placeholder','flex','items-center','justify-center');">
+                    </div>
+                </div>
+                <div class="mt-12 fade-in">
+                    <a href="#contact" class="btn btn-primary">Connect with Our Team</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 7: The Concorde Circle -->
+        <section id="circle" class="section-padding bg-midnight">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-12">
+                    <!-- Text Content -->
+                    <div class="lg:w-1/2 text-center lg:text-left fade-in">
+                        <h2 class="font-heading text-4xl sm:text-5xl text-ivory mb-4">The Concorde Circle</h2>
+                        <h3 class="font-heading text-2xl text-gold mb-6">Invitation-Only Privileges for the Globally Mobile</h3>
+                        <p class="text-lg text-ivory/80 mb-6">
+                            The Concorde Circle offers members personalized management across travel, real estate, and lifestyle. Each member is paired with a dedicated advisor who ensures their world operates seamlessly.
+                        </p>
+                        <p class="font-heading text-xl text-gold mb-10">
+                            A single point of contact. A world of access.
+                        </p>
+                        <a href="#contact" class="btn btn-primary">Request Access</a>
+                    </div>
+                    <!-- Image -->
+                    <div class="lg:w-1/2 fade-in" style="transition-delay: 200ms;">
+                        <img src="https://res.cloudinary.com/drhr62tc3/image/upload/v1761300801/freepik__a-meticulous-topdown-flatlay-knolling-style-shot-w__1916_poc4d0.jpg"
+                             alt="A bespoke, curated travel itinerary and passport."
+                             class="rounded-lg shadow-2xl object-cover w-full h-full aspect-[4/3]"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x450/08063C/E3CDA8?text=Bespoke+Service';this.classList.add('image-placeholder');">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Testimonials -->
+        <section id="testimonials" class="section-padding bg-navy relative overflow-hidden">
+            <div class="container mx-auto px-6 relative z-10">
+                <h2 class="font-heading text-4xl sm:text-5xl text-ivory text-center mb-16 fade-in">Voices of Experience</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-midnight/50 p-8 rounded-lg shadow-xl backdrop-blur-sm border border-indigo/30 fade-in">
+                        <p class="text-xl font-heading text-ivory mb-6">
+                            “My new home was stocked with my favorite wine the day I arrived. They manage transitions like symphonies.”
+                        </p>
+                        <span class="text-gold font-semibold tracking-wider">L.A., Monaco → Dubai</span>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="bg-midnight/50 p-8 rounded-lg shadow-xl backdrop-blur-sm border border-indigo/30 fade-in" style="transition-delay: 200ms;">
+                        <p class="text-xl font-heading text-ivory mb-6">
+                            “They didn’t just move my car — they moved my life.”
+                        </p>
+                        <span class="text-gold font-semibold tracking-wider">A.R., London → Los Angeles</span>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="bg-midnight/50 p-8 rounded-lg shadow-xl backdrop-blur-sm border border-indigo/30 fade-in" style="transition-delay: 400ms;">
+                        <p class="text-xl font-heading text-ivory mb-6">
+                            “Precision, privacy, and a kind of quiet excellence you rarely find.”
+                        </p>
+                        <span class="text-gold font-semibold tracking-wider">H.T., Singapore</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Background Image -->
+            <img src="https://res.cloudinary.com/drhr62tc3/image/upload/v1761300800/freepik__wormseye-view-lowangle-shot-with-a-24mm-wideangle-__1917_qorrl9.jpg"
+                 alt="Calm yacht deck at dawn."
+                 class="absolute inset-0 w-full h-full object-cover z-0 opacity-10"
+                 onerror="this.onerror=null;this.style.display='none';">
+        </section>
+
+        <!-- Section 9: Contact -->
+        <section id="contact" class="section-padding bg-midnight">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-12">
+                    <!-- Form -->
+                    <div class="lg:w-1/2 w-full fade-in">
+                        <h2 class="font-heading text-4xl sm:text-5xl text-ivory mb-4">Begin Your Sterling Experience</h2>
+                        <p class="text-lg text-ivory/80 mb-8">
+                            Every extraordinary journey begins with a single conversation. Tell us how we can make your next move seamless.
+                        </p>
+                        
+                        <form id="contact-form" class="space-y-6">
+                            <div>
+                                <label for="name" class="hidden">Name</label>
+                                <input type="text" id="name" name="name" placeholder="Name" required
+                                       class="w-full bg-navy border border-indigo/50 rounded-lg py-3 px-4 text-ivory placeholder-ivory/50 focus:outline-none focus:ring-2 focus:ring-gold/50">
+                            </div>
+                            <div>
+                                <label for="email" class="hidden">Email</label>
+                                <input type="email" id="email" name="email" placeholder="Email" required
+                                       class="w-full bg-navy border border-indigo/50 rounded-lg py-3 px-4 text-ivory placeholder-ivory/50 focus:outline-none focus:ring-2 focus:ring-gold/50">
+                            </div>
+                            <div>
+                                <label for="message" class="hidden">Message</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Message" required
+                                          class="w-full bg-navy border border-indigo/50 rounded-lg py-3 px-4 text-ivory placeholder-ivory/50 focus:outline-none focus:ring-2 focus:ring-gold/50"></textarea>
+                            </div>
+                            <div>
+                                <label for="contact-time" class="hidden">Preferred Contact Time</label>
+                                <input type="text" id="contact-time" name="contact-time" placeholder="Preferred Contact Time (Optional)"
+                                       class="w-full bg-navy border border-indigo/50 rounded-lg py-3 px-4 text-ivory placeholder-ivory/50 focus:outline-none focus:ring-2 focus:ring-gold/50">
+                            </div>
+                            <div>
+                                <button type="submit" class="btn btn-primary w-full sm:w-auto">Speak with a Concierge</button>
+                            </div>
+                        </form>
+                        <div id="form-success" class="hidden mt-6 text-gold p-4 bg-navy rounded-lg border border-gold/30">
+                            Thank you. A member of our lifestyle team will reach out discreetly within the hour.
+                        </div>
+                    </div>
+                    <!-- Image -->
+                    <div class="lg:w-1/2 w-full mt-10 lg:mt-0 fade-in" style="transition-delay: 200ms;">
+                        <img src="https://res.cloudinary.com/drhr62tc3/image/upload/v1761300802/freepik__a-minimalist-medium-shot-with-a-japandi-aesthetic-__1913_ylyqfg.jpg"
+                             alt="A single, elegant white orchid in a minimalist vase."
+                             class="rounded-lg shadow-2xl object-cover w-full h-full aspect-[4/3] lg:aspect-auto"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x600/08063C/E3CDA8?text=Elegance';this.classList.add('image-placeholder');">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-indigo text-ivory/70 py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+                <!-- Logo & Copyright -->
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center justify-center md:justify-start space-x-3 mb-4">
+                        <img src="https://res.cloudinary.com/drhr62tc3/image/upload/v1761297850/STERLING_SVG_k6p6kl.svg" alt="Logo" class="h-8 w-8"
+                         onerror="this.onerror=null;this.style.display='none';">
+                        <span class="font-heading text-lg text-ivory">The Sterling Concorde</span>
+                    </div>
+                    <p class="text-sm">&copy; 2025 The Sterling Concorde. All rights reserved.</p>
+                </div>
+                
+                <!-- Footer Ethos -->
+                <div class="mb-6 md:mb-0">
+                    <p class="font-heading text-lg text-ivory">Discretion • Excellence • Presence</p>
+                </div>
+                
+                <!-- Contact & Social -->
+                <div class="text-sm">
+                    <a href="mailto:concierge@sterlingconcorde.com" class="hover:text-gold transition-colors block mb-2">concierge@sterlingconcorde.com</a>
+                    <a href="tel:+XXXX" class="hover:text-gold transition-colors block mb-4">+XXX XXX XXX</a>
+                    <div class="flex justify-center md:justify-start space-x-4">
+                        <a href="#" class="hover:text-gold transition-colors">LinkedIn</a>
+                        <span>/</span>
+                        <a href="#" class="hover:text-gold transition-colors">Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            
+            // Mobile Menu Toggle
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+            
+            // Close mobile menu when a link is clicked
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // Smooth Scroll for all anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    if(targetElement) {
+                        // Calculate offset for fixed header
+                        const headerOffset = document.querySelector('header').offsetHeight;
+                        const elementPosition = targetElement.getBoundingClientRect().top;
+                        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: "smooth"
+                        });
+                    }
+                });
+            });
+            
+            // Fade-in animations on scroll
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1 // Trigger when 10% of the element is visible
+            });
+
+            document.querySelectorAll('.fade-in').forEach(el => {
+                observer.observe(el);
+            });
+            
+            // Contact Form Submission
+            const contactForm = document.getElementById('contact-form');
+            const formSuccess = document.getElementById('form-success');
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                // In a real app, you'd send this data to a server.
+                // For this demo, we'll just show the success message.
+                contactForm.reset();
+                formSuccess.classList.remove('hidden');
+                
+                // Hide the message after 5 seconds
+                setTimeout(() => {
+                    formSuccess.classList.add('hidden');
+                }, 5000);
+            });
+
+        });
+    </script>
+
+</body>
+</html>
+
+
+
